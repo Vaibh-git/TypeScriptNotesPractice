@@ -1,4 +1,4 @@
-function Switch(day :number):void{
+/* function Switch(day :number):void{
 
     switch(day){
        
@@ -33,3 +33,28 @@ Switch(5);
 Switch(6);
 Switch(7);
 
+ */
+
+function Switch(browser:string):void{
+
+    switch(browser){
+
+        case "Chrome" :
+            console.log("Launch Chrome");
+            break;
+        case "Firefox" :
+            console.log("Launch Firefox");
+            break;
+        case "Safari" :
+            console.log("Launch Safari");
+            break;
+        case "Edge" :
+            console.log("Launch Edge");
+
+    }
+
+}
+Switch("Chrome");
+Switch("Firefox");
+Switch("Safari");
+Switch("Edge");
